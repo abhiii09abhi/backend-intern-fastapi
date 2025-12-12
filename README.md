@@ -18,7 +18,6 @@
 - [Authentication Flow](#-authentication-flow)
 - [Database Schema](#-database-schema)
 - [Testing](#-testing)
-- [Deployment](#-deployment)
 - [Tech Stack](#-tech-stack)
 - [Contributing](#-contributing)
 
